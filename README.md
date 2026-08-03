@@ -5,9 +5,9 @@
 
 The framework makes three principal contributions:
 
-(i) a physically consistent degradation pipeline that models depth-dependent downwelling irradiance, biological optical processes including chlorophyll-\emph{a} absorption, CDOM, and fluorescence, together with forward and backward environmental scattering across all ten Jerlov water types.
-(ii) a comprehensive paired benchmark accompanied by complete physical metadata. 
-(iii) a two-axis validation methodology based on \emph{hyper-realism} and \emph{generalizability}.
+1. A physically consistent degradation pipeline that models depth-dependent downwelling irradiance, biological optical processes including chlorophyll-a absorption, CDOM, and fluorescence, together with forward and backward environmental scattering across all ten Jerlov water types.
+2. A comprehensive paired benchmark accompanied by complete physical metadata.
+3. A two-axis validation methodology based on *hyper-realism* and *generalizability*.
 
 
 # Evaluation
@@ -36,3 +36,25 @@ FID
 
 
 SIFT Matching
+
+!Images
+
+
+
+
+
+
+
+
+
+
+
+# Citation
+```tex
+@article{Makam2026PiSUB,
+  title={π-SUB: A Physics-Informed Synthetic Underwater Benchmark for Generalizable Underwater Image Enhancement},
+  author={...},
+  journal={...},
+  year={2026}
+}
+```
