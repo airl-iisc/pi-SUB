@@ -1,5 +1,5 @@
 # pi-SUB
-Physics-informed synthetic underwater benchmark framework (pi-SUB) generated dataset comprising of paired synthetic underwater--reference images spanning shallow-to-deep and coastal-to-oceanic environments.
+π-SUB is a physics-informed synthetic underwater benchmark framework that generates hyper-realistic paired underwater images using measured Jerlov optical properties, depth-dependent radiative transfer, and biologically driven optical phenomena, enabling reproducible training and evaluation of generalizable UIE models.
 
 ![Architecture](pisub.png)
 
