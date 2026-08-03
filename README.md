@@ -1,13 +1,13 @@
 # pi-SUB
 Physics-informed synthetic underwater benchmark framework (pi-SUB) generated dataset comprising of paired synthetic underwater--reference images spanning shallow-to-deep and coastal-to-oceanic environments.
 
+![Architecture](images/architecture.png)
 
 The framework makes three principal contributions:
 
 (i) a physically consistent degradation pipeline that models depth-dependent downwelling irradiance, biological optical processes including chlorophyll-\emph{a} absorption, CDOM, and fluorescence, together with forward and backward environmental scattering across all ten Jerlov water types.
 (ii) a comprehensive paired benchmark accompanied by complete physical metadata. 
 (iii) a two-axis validation methodology based on \emph{hyper-realism} and \emph{generalizability}.
-
 
 
 # Evaluation
@@ -26,27 +26,13 @@ UIQM and NIQE
 
 
 FID
-\begin{table}[htbp]
-    \centering
-    \caption{Cluster-wise and global FID against real distributions (UIEB + RUIE + SQUID + OceanDark + FishTrac).
-    Lower is better. Best per column in \cellcolor{best}{cyan}.}
-    \setlength{\tabcolsep}{4.5pt}
-    \begin{tabular}{lccccccccc}
-        \toprule
-        Dataset & C1 & C2 & C3 & C4 & C5 & C6 & C7 & Global \\
-        \midrule
-        SUID & 278 & 348 & 258 & 207 & 274 & 355 & 258 & 230 \\
-        SUIEB & 254 & 248 & 316 & --- & 290 & 394 & 215 & 192 \\
-        PHISWID & 291 & 271 & 278 & 256 & 392 & --- & 272 & 227 \\
-        Syrea &\cellcolor{second}{249} &\cellcolor{second}{235} &\cellcolor{second}{232} & \cellcolor{second}{203} &\cellcolor{second}{234} &\cellcolor{second}{262} &\cellcolor{second}{225} &\cellcolor{second}{176} \\
+| **Dataset**            |  **C1** |  **C2** |  **C3** |  **C4** |  **C5** |  **C6** |  **C7** | **Global** |
+| ---------------------- | ------: | ------: | ------: | ------: | ------: | ------: | ------: | ---------: |
+| SUID                   |     278 |     348 |     258 |     207 |     274 |     355 |     258 |        230 |
+| SUIEB                  |     254 |     248 |     316 |       — |     290 |     394 |     215 |        192 |
+| PHISWID                |     291 |     271 |     278 |     256 |     392 |       — |     272 |        227 |
+| **Syrea** *(2nd best)* | **249** | **235** | **232** | **203** | **234** | **262** | **225** |    **176** |
+| **π-SUB** *(Best)*     | **192** | **196** | **126** | **105** | **183** | **232** | **142** |     **95** |
 
-        \textbf{$\pi$-SUB} &\cellcolor{best}{\textbf{192}} &\cellcolor{best}{\textbf{196}} &\cellcolor{best}{\textbf{126}} &\cellcolor{best}{\textbf{105}} &\cellcolor{best}{\textbf{183}} &\cellcolor{best}{\textbf{232}} &\cellcolor{best}{\textbf{142}} &\cellcolor{best}{\textbf{95}}\\
-        \bottomrule
-    \end{tabular}  \label{tab:fid_clusters}
-\end{table}
-
-OOD
-
-Perceptual Clustering
 
 SIFT Matching
