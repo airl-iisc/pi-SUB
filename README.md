@@ -1,7 +1,11 @@
 # π--SUB
 π-SUB is a physics-informed synthetic underwater benchmark framework that generates hyper-realistic paired underwater images using measured Jerlov optical properties, depth-dependent radiative transfer, and biologically driven optical phenomena, enabling reproducible training and evaluation of generalizable UIE models.
 
-![Architecture](pisub.png)
+
+
+<p align="center">
+  <img src="pisub.png" alt="Ablation Study" width="400" height="500">
+</p>
 
 The framework makes three principal contributions:
 
@@ -10,16 +14,25 @@ The framework makes three principal contributions:
 3. A two-axis validation methodology based on *hyper-realism* and *generalizability*.
 
 # Degredation with Depth Variation of different water types
-![Images](Media/depth_prog.png)
+
+<p align="center">
+  <img src="Media/depth_prog.png" alt="Ablation Study" width="500" height="300">
+</p>
+
 
 # π-SUB Generated Images 
 
-![Images](Media/type1&1C.png)
+
+<p align="center">
+  <img src="Media/type1&1C.png" alt="Ablation Study" width="500" height="400">
+</p>
 
 # Hyper-realism
 
 Per-Cluter Grid
-![Images](Media/type1&1C.png)
+<p align="center">
+  <img src="Media/cluster_grid.png" alt="Ablation Study" width="600" height="600">
+</p>
 
 # Evaluation
 
