@@ -1,5 +1,5 @@
-# π--SUB (Code base will be released soon)
-π-SUB is a physics-informed synthetic underwater benchmark framework that generates hyper-realistic paired underwater images using measured Jerlov optical properties, depth-dependent radiative transfer, and biologically driven optical phenomena, enabling reproducible training and evaluation of generalizable UIE models.
+# $\pi$-SUB (Code base will be released soon)
+$\pi$-SUB is a physics-informed synthetic underwater benchmark framework that generates hyper-realistic paired underwater images using measured Jerlov optical properties, depth-dependent radiative transfer, and biologically driven optical phenomena, enabling reproducible training and evaluation of generalizable UIE models.
 
 
 <p align="center">
@@ -12,14 +12,14 @@ The framework makes three principal contributions:
 2. A comprehensive paired benchmark accompanied by complete physical metadata.
 3. A two-axis validation methodology based on *hyper-realism* and *generalizability*.
 
-# Degradation with Depth Variation of different water types
-<!--
+<!-- # Degradation with Depth Variation of different water types
+
 <p align="center">
   <img src="Media/depth_prog.png" alt="Ablation Study" width="500" height="300">
 </p> -->
 
 
-# π-SUB Generated Images 
+# $\pi$-SUB Generated Images 
 
 
 <p align="center">
@@ -55,14 +55,14 @@ FID
 | SUIEB                  |     254 |     248 |     316 |       — |     290 |     394 |     215 |        192 |
 | PHISWID                |     291 |     271 |     278 |     256 |     392 |       — |     272 |        227 |
 | **Syrea** *(2nd best)* | **249** | **235** | **232** | **203** | **234** | **262** | **225** |    **176** |
-| **π-SUB** *(Best)*     | **192** | **196** | **126** | **105** | **183** | **232** | **142** |     **95** |
+| **$\pi$-SUB** *(Best)*     | **192** | **196** | **126** | **105** | **183** | **232** | **142** |     **95** |
 
-
+<!--
 # SIFT Matching
 
-![Images](Media/sift.png)
+![Images](Media/sift.png) -->
 
-# Ablation of π--SUB
+# Ablation of $\pi$--SUB
 
 ![Ablation](Media/ablation.png)
 
