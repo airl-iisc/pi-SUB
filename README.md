@@ -27,11 +27,11 @@ The framework makes three principal contributions:
 </p>
 
 # Hyper-realism
-<!--
+
 Per-Cluster Grid
 <p align="center">
   <img src="Media/cluster_grid.png" alt="Ablation Study" width="600" height="600">
-</p> -->
+</p> 
 
 # Evaluation
 <!--
@@ -80,10 +80,13 @@ FID
 
 # Citation
 ```tex
-@article{Makam2026PiSUB,
-  title={π-SUB: A Physics-Informed Synthetic Underwater Benchmark for Generalizable Underwater Image Enhancement},
-  author={...},
-  journal={...},
-  year={2026}
+@article{maddali2026,
+      title={$\pi$-SUB: A Physics-Informed Synthetic Underwater Benchmark Dataset for Underwater Image Enhancement}, 
+      author={Namritha Lasyapriya Maddali and Rajini Makam and Suresh Sundaram and Narasimhan Sundararajan},
+      year={2026},
+      eprint={2608.10589},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.10589} 
 }
 ```
