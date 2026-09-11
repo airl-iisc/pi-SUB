@@ -74,7 +74,10 @@ FID
 | Base + SP         |     2.9851 |     4.3382 |
 | **Full** *(Best)* | **3.1829** | **3.4129** |
 
-
+# Data 
+The dataset is available on the following websites:
+1. [IEEE DataPort](https://ieee-dataport.org/documents/p-sub-physics-informed-synthetic-underwater-benchmark-dataset-underwater-image)
+2. [Huggingface](https://huggingface.co/datasets/rajinimakam/pi-SUB/tree/main)
 
 
 
